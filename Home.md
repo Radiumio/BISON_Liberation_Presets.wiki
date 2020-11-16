@@ -14,6 +14,7 @@ Before you get started, however, there are some prerequisites you might want to 
 ## PREREQUISITES
 * Patience
 * A code editor like Visual Studio Code. This is not required but makes life much easier. Notepad++ might also suffice.
+* GitHub Desktop, to easily clone repositories and make changes.
 * Creativity
 
 If you feel like you satisfy all the above and want to get started, head to the first page and get started!
