@@ -1,6 +1,6 @@
 # Welcome to the Preset Wiki!
 <p align="center">
-  <img src="https://cdn.discordapp.com/attachments/744551100820094997/777905844242350110/BISON_Liberation_Wiki_Header.png">
+  <img src="https://cdn.discordapp.com/attachments/744551100820094997/1007962537381351545/BISON_Liberation_Wiki_Header.png">
 </p>
 
 *Here, there'll be instructions on how to begin creating a preset, and then how to properly commit to the GitHub.*
